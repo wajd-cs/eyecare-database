@@ -4,9 +4,6 @@
 
 **A relational database for an eyewear retail business — modeling customers, products, and orders in MySQL, with reporting queries for sales analysis.**
 
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Complete-2EA44F?style=for-the-badge)
 
 </div>
 
@@ -119,4 +116,4 @@ SELECT * FROM Customer_Orders_View;
 Computer Science Student | Data Analysis & Software Development
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wajd-al-luhaibi-9194a1396)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:wajdalharbics@gmail.com)
+
